@@ -42,7 +42,7 @@ html {
   scroll-behavior: smooth;
 }
 
-body.home {
+ {
   font-family: 'Segoe UI', sans-serif; /*font for descriptions*/
   font-weight: 400;
   background-color: var(--coffee-foam);
@@ -54,7 +54,7 @@ body.home {
 /* =========================================
    TYPOGRAPHY
    ========================================= */
-body.home h2 {       /*"step in" titles*/
+ h2 {       /*"step in" titles*/
   font-family: 'Segoe UI', serif;
   font-size: 2rem;
   color: var(--coffee-medium);
@@ -63,17 +63,18 @@ body.home h2 {       /*"step in" titles*/
   border-bottom: 2px solid var(--coffee-cream);
 }
 
-body.home hr {
+ hr {
   border: none;
   border-top: 2px solid var(--coffee-light);
   opacity: 0.5;
   margin: 0.5rem 0;
 }
 
+
 /* =========================================
    HEADER
    ========================================= */
-body.home header {
+ header {
   background: linear-gradient(135deg, var(--coffee-espresso) 0%, var(--coffee-dark) 60%, var(--coffee-medium) 100%);
   padding: 2.5rem 2rem 1.5rem;
   text-align: center;
@@ -81,7 +82,7 @@ body.home header {
   overflow: hidden;
 }
 
-body.home header h1#title {  /*"Vinze and baboy's..." title*/
+ header h1#title {  /*"Vinze and baboy's..." title*/
   font-family: 'Segoe UI', serif;
   font-weight: 700;
   color: var(--coffee-cream);
@@ -93,7 +94,7 @@ body.home header h1#title {  /*"Vinze and baboy's..." title*/
 /* =========================================
    WELCOME TEXT
    ========================================= */
-body.home #welcome {
+ #welcome {
   display: block;
   text-align: center;
   font-size: 1.05rem;
@@ -106,7 +107,7 @@ body.home #welcome {
 /* =========================================
    NAVIGATION BAR
    ========================================= */
-body.home .navBar {
+ .navBar {
   background-color: var(--coffee-dark);
   display: flex;
   justify-content: center;
@@ -117,7 +118,7 @@ body.home .navBar {
   z-index: 100; /*Ensures it is always on top of other elements*/
 }
 
-body.home a.navigation {
+ a.navigation {
   display: inline-block;
   padding: 1rem 2rem;   /* Gap between nav items */
   color: var(--coffee-cream);
@@ -132,7 +133,7 @@ body.home a.navigation {
 /* =========================================
    BANNER IMAGE
    ========================================= */
-body.home #banner {
+ #banner {
   display: block;
   width: 100%;
   max-width: 900px;
@@ -147,7 +148,7 @@ body.home #banner {
 /* =========================================
    ANCHOR LINKS (Go to Bottom / Back to Top)
    ========================================= */
-body.home a {
+ a {
   display: block;
   text-align: center;
   font-size: 1rem;
@@ -158,7 +159,7 @@ body.home a {
 /* =========================================
    COFFEE CONTENT SECTIONS
    ========================================= */
-body.home .coffee {
+ .coffee {
   background-color: var(--coffee-foam);
   max-width: 900px;
   margin: 2rem auto; /*centers the whole section*/
@@ -169,7 +170,7 @@ body.home .coffee {
   position: relative;
 }
 
-body.home .coffee::before {   /*vertical strip design on the left side of boxes*/
+ .coffee::before {   /*vertical strip design on the left side of boxes*/
   content: '';
   position: absolute;
   top: 0;
@@ -183,13 +184,13 @@ body.home .coffee::before {   /*vertical strip design on the left side of boxes*
 /* =========================================
    ORDERED LIST - Steps in Making Coffee
    ========================================= */
-body.home .coffee ol {
+ .coffee ol {
   padding-left: 0;
   list-style: none;
   counter-reset: coffee-steps;
 }
 
-body.home .coffee ol li { /*Numbered list of steps*/
+ .coffee ol li { /*Numbered list of steps*/
   counter-increment: coffee-steps;
   position: relative;
   padding: 0 0 0.6rem 3rem;
@@ -199,7 +200,7 @@ body.home .coffee ol li { /*Numbered list of steps*/
   line-height: 2;
 }
 
-body.home .coffee ol li::before { /*coloring of the step numbers and their positioning*/
+ .coffee ol li::before { /*coloring of the step numbers and their positioning*/
   content: counter(coffee-steps);
   position: absolute;
   left: 0;
@@ -220,7 +221,7 @@ body.home .coffee ol li::before { /*coloring of the step numbers and their posit
 /* =========================================
    DEFINITION PARAGRAPHS
    ========================================= */
-body.home p.definition { /*definition section*/
+ p.definition { /*definition section*/
   font-size: 1rem;
   color: var(--text-mid);
   line-height: 2;
@@ -230,7 +231,7 @@ body.home p.definition { /*definition section*/
 /* =========================================
    EMPHASIS SPANS
    ========================================= */
-body.home span.emphasis {  /*for words that need to be emphasized in the descriptions*/
+ span.emphasis {  /*for words that need to be emphasized in the descriptions*/
   font-weight: 700;
   color: var(--coffee-medium);
   font-style: italic;
@@ -239,7 +240,7 @@ body.home span.emphasis {  /*for words that need to be emphasized in the descrip
 /* =========================================
    COFFEE CUP IMAGE
    ========================================= */
-body.home .coffee img {
+ .coffee img {
   display: block;
   width: 400px;
   max-width: 100%;
@@ -254,7 +255,7 @@ body.home .coffee img {
 /* =========================================
    ORDER COFFEE BUTTON
    ========================================= */
-body.home #orderCoffee {
+ #orderCoffee {
   display: block;
   margin: 0 auto;
   padding: 0.9rem 2.8rem;
@@ -273,7 +274,7 @@ body.home #orderCoffee {
 /* =========================================
    FOOTER
    ========================================= */
-body.home footer {
+ footer {
   background: linear-gradient(135deg, var(--coffee-espresso), var(--coffee-dark));
   color: var(--coffee-cream);
   text-align: center;
@@ -281,7 +282,7 @@ body.home footer {
   margin-top: 2.5rem;
 }
 
-body.home footer p#title { /*"Contact Us" title in the footer*/
+ footer p#title { /*"Contact Us" title in the footer*/
   font-family: 'Segoe UI', serif;
   font-size: 1.5rem;
   font-weight: 500;
@@ -290,37 +291,94 @@ body.home footer p#title { /*"Contact Us" title in the footer*/
   margin-bottom: 0.6rem;
 }
 
-body.home .contacts { /*email and phone number in the footer*/
+ .contacts { /*email and phone number in the footer*/
   font-size: 1.25rem;
   color: var(--coffee-cream);
   line-height: 2;
 }
 
-body.home footer p { /*all rights reserved thingy*/
+ footer p { /*all rights reserved thingy*/
   color: rgba(245, 236, 215, 0.65);
   font-size: 1.25rem;
   margin-top: 0.5rem;
 }
 
 /* =========================================
+   ABOUT PAGE (Videos and Team Members)
+   ========================================= */
+  .coffee ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem; /* Increased gap slightly */
+    justify-content: center;
+    padding: 1.5rem 0;
+  }
+
+  .coffeeVideo {
+    width: 100%;
+    max-width: 280px; 
+    aspect-ratio: 16 / 9; /* Perfect video scaling */
+    height: auto; /* Lets aspect-ratio control the height */
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-deep);
+    border: 3px solid var(--coffee-light);
+    filter: sepia(40%); 
+    transition: all 0.3s ease-in-out; /* Smooth animation for hover */
+  }
+
+  .coffeeVideo:hover {
+    transform: translateY(-8px) scale(1.03); /* Lifts up and grows slightly */
+    box-shadow: 0 15px 25px rgba(44, 26, 14, 0.4); 
+    filter: sepia(0%); /* Returns to full color */
+    border-color: var(--accent-gold); /* Changes border color */
+  }
+
+  .coffee table td {
+    padding: 0.5rem;
+    transition: transform 0.3s ease; /* Prepares the cell for animation */
+  }
+
+  /* Tilts the whole table column (image + text) on hover */
+  .coffee table td:hover {
+    transform: rotate(-3deg) scale(1.05); 
+    cursor: pointer;
+  }
+
+  .teamMember {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--coffee-cream);
+    box-shadow: var(--shadow-soft);
+    margin: 0 auto;
+    transition: border-color 0.3s;
+  }
+
+  .coffee table td:hover .teamMember {
+    border-color: var(--accent-gold); /* Border turns gold on hover */
+  }
+
+/* =========================================
    RESPONSIVE(Scalability for smaller screens)
    ========================================= */
 @media (max-width: 700px) {
-  body.home header h1#title {
+   header h1#title {
     font-size: 1.5rem;
   }
 
-  body.home a.navigation {
+   a.navigation {
     padding: 0.75rem 1.2rem;
     font-size: 0.8rem;
   }
 
-  body.home .coffee {
+   .coffee {
     padding: 1.5rem 1.2rem;
     margin: 1rem 0.8rem;
   }
 
-  body.home #banner {
+   #banner {
     height: 200px;
     border-radius: var(--radius);
   }
